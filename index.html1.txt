@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Papa ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#120018,#2b0a3d,#120018);
+color:white;
+overflow-x:hidden;
+}
+
+/* CONFETTI */
+
+canvas{
+position:fixed;
+top:0;
+left:0;
+pointer-events:none;
+z-index:20;
+}
+
+/* FIRST SCREEN */
+
+#welcome{
+position:fixed;
+width:100%;
+height:100vh;
+background:linear-gradient(135deg,#0d0614,#260d38);
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:50;
+transition:1s;
+}
+
+.welcome-box{
+text-align:center;
+padding:30px;
+}
+
+.gift{
+font-size:80px;
+animation:float 2s infinite;
+}
+
+@keyframes float{
+50%{
+transform:translateY(-15px);
+}
+}
+
+.welcome-box h1{
+font-size:45px;
+color:#ffd166;
+margin:15px 0;
+}
+
+.welcome-box p{
+color:#ddd;
+margin-bottom:25px;
+}
+
+.open-btn{
+padding:16px 30px;
+border:none;
+border-radius:40px;
+font-size:17px;
+font-weight:bold;
+cursor:pointer;
+background:#ffd166;
+color:#4a2030;
+box-shadow:0 0 25px #ffd166;
+}
+
+.open-btn:hover{
+transform:scale(1.05);
+}
+
+/* HERO */
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:55px;
+color:#ffd166;
+}
+
+.hero p{
+font-size:18px;
+margin-top:15px;
+line-height:1.7;
+color:#eee;
+}
+
+/* BUTTON */
+
+.music-btn{
+position:fixed;
+bottom:20px;
+right:20px;
+width:55px;
+height:55px;
+border-radius:50%;
+border:none;
+font-size:24px;
+cursor:pointer;
+background:#ffd166;
+z-index:30;
+}
+
+/* SECTIONS */
+
+section{
+padding:70px 8%;
+text-align:center;
+}
+
+.title{
+font-size:38px;
+color:#ffd166;
+margin-bottom:20px;
+}
+
+/* MESSAGE */
+
+.message{
+max-width:750px;
+margin:auto;
+background:rgba(255,255,255,.08);
+padding:30px;
+border-radius:20px;
+line-height:1.9;
+font-size:17px;
+}
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:18px;
+margin-top:30px;
+}
+
+.gallery img{
+width:100%;
+height:330px;
+object-fit:cover;
+border-radius:18px;
+transition:.4s;
+box-shadow:0 8px 20px rgba(0,0,0,.4);
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* FOOTER */
+
+footer{
+padding:25px;
+text-align:center;
+color:#bbb;
+}
+
+/* MOBILE */
+
+@media(max-width:700px){
+
+.hero h1{
+font-size:40px;
+}
+
+.gallery{
+grid-template-columns:1fr;
+}
+
+.gallery img{
+height:420px;
+}
+
+.title{
+font-size:30px;
+}
+
+.message{
+font-size:16px;
+padding:22px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<canvas id="confetti"></canvas>
+
+<!-- FIRST SCREEN -->
+
+<div id="welcome">
+
+<div class="welcome-box">
+
+<div class="gift">🎁</div>
+
+<h1>Happy Birthday Papa ❤️</h1>
+
+<p>A special surprise made with love just for you...</p>
+
+<button class="open-btn" onclick="openSurprise()">
+
+Tap to open your surprise ✨
+
+</button>
+
+</div>
+
+</div>
+
+
+<!-- HERO -->
+
+<div class="hero">
+
+<div>
+
+<h1>Happy Birthday Papa ❤️🎂</h1>
+
+<p>
+To the strongest, kindest and most loving father.<br>
+Thank you for always protecting us and filling our lives with happiness.
+</p>
+
+</div>
+
+</div>
+
+
+<!-- MESSAGE -->
+
+<section>
+
+<h2 class="title">A Message For You ❤️</h2>
+
+<div class="message">
+
+<p>
+Dear Papa ❤️
+</p>
+
+<p>
+On your special day I want to thank you for everything you do for our family.
+Your love, sacrifices and support mean more than words can ever express.
+</p>
+
+<p>
+May Allah bless you with good health, endless happiness,
+peace and a beautiful long life filled with smiles.
+</p>
+
+<p>
+Happy Birthday once again Papa. We love you forever ❤️
+</p>
+
+</div>
+
+</section>
+
+
+<!-- GALLERY -->
+
+<section>
+
+<h2 class="title">Beautiful Memories 📸</h2>
+
+<div class="gallery">
+
+<img src="papa.jpg">
+
+<img src="papa1.jpg">
+
+<img src="papa2.jpg">
+
+<img src="papa3.jpg">
+
+<img src="papa4.jpg">
+
+<img src="papa5.jpg">
+
+</div>
+
+</section>
+
+
+<section>
+
+<h2 class="title">Cheers To You Papa 🥳</h2>
+
+<p style="font-size:18px;color:#ddd;">
+Keep smiling, keep shining and keep inspiring us every day. ❤️
+</p>
+
+</section>
+
+<footer>
+
+Made with endless love ❤️
+
+</footer>
+
+
+<!-- MUSIC BUTTON -->
+
+<button class="music-btn" onclick="toggleMusic()">🎵</button>
+
+
+<script>
+
+/* OPEN SURPRISE */
+
+function openSurprise(){
+
+document.getElementById("welcome").style.opacity="0";
+
+setTimeout(()=>{
+document.getElementById("welcome").style.display="none";
+},1000);
+
+startMusic();
+
+}
+
+
+/* BIRTHDAY MELODY */
+
+let audioCtx;
+let playing=false;
+
+const notes={
+"C4":261.63,
+"D4":293.66,
+"E4":329.63,
+"F4":349.23,
+"G4":392,
+"A4":440,
+"B4":493.88,
+"C5":523.25,
+"D5":587.33,
+"E5":659.25,
+"G5":783.99
+};
+
+const melody=[
+["G4",300],["G4",300],["A4",600],["G4",600],["C5",600],["B4",900],
+["G4",300],["G4",300],["A4",600],["G4",600],["D5",600],["C5",900],
+["G4",300],["G4",300],["G5",600],["E5",600],["C5",600],["B4",600],["A4",900],
+["F5",300],["F5",300],["E5",600],["C5",600],["D5",600],["C5",1000]
+];
+
+function playTone(freq,time,duration){
+
+let osc=audioCtx.createOscillator();
+let gain=audioCtx.createGain();
+
+osc.frequency.value=freq;
+osc.type="sine";
+
+gain.gain.setValueAtTime(0.001,time);
+gain.gain.exponentialRampToValueAtTime(.18,time+.02);
+gain.gain.exponentialRampToValueAtTime(.001,time+duration/1000);
+
+osc.connect(gain);
+gain.connect(audioCtx.destination);
+
+osc.start(time);
+osc.stop(time+duration/1000);
+
+}
+
+function startMusic(){
+
+if(playing)return;
+
+audioCtx=new(window.AudioContext||window.webkitAudioContext)();
+
+let current=audioCtx.currentTime;
+
+melody.forEach(n=>{
+
+playTone(notes[n[0]],current,n[1]);
+
+current+=n[1]/1000+.05;
+
+});
+
+playing=true;
+
+setTimeout(()=>playing=false,15000);
+
+}
+
+function toggleMusic(){
+startMusic();
+}
+
+
+/* CONFETTI */
+
+const canvas=document.getElementById("confetti");
+
+const ctx=canvas.getContext("2d");
+
+canvas.width=window.innerWidth;
+canvas.height=window.innerHeight;
+
+let pieces=[];
+
+for(let i=0;i<180;i++){
+
+pieces.push({
+
+x:Math.random()*canvas.width,
+y:Math.random()*canvas.height,
+r:Math.random()*6+4,
+d:Math.random()*180,
+color:`hsl(${Math.random()*360},100%,60%)`,
+tilt:Math.random()*10-10
+
+});
+
+}
+
+function draw(){
+
+ctx.clearRect(0,0,canvas.width,canvas.height);
+
+pieces.forEach(p=>{
+
+ctx.beginPath();
+
+ctx.lineWidth=p.r;
+
+ctx.strokeStyle=p.color;
+
+ctx.moveTo(p.x,p.y);
+
+ctx.lineTo(p.x+p.tilt,p.y+p.tilt);
+
+ctx.stroke();
+
+});
+
+update();
+
+requestAnimationFrame(draw);
+
+}
+
+function update(){
+
+pieces.forEach(p=>{
+
+p.y+=2;
+
+p.x+=Math.sin(p.d)*1;
+
+if(p.y>canvas.height){
+
+p.y=-10;
+p.x=Math.random()*canvas.width;
+
+}
+
+});
+
+}
+
+draw();
+
+window.addEventListener("resize",()=>{
+
+canvas.width=window.innerWidth;
+canvas.height=window.innerHeight;
+
+});
+
+</script>
+
+</body>
+</html>
